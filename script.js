@@ -53,7 +53,7 @@ contactForm.addEventListener("submit", function (event) {
 
 
     const mailtoLink =
-        `mailto:sujatakulkarni0901@gmail.com` +
+        `mailto:aniketjagtap737@gmail.com` +
         `?subject=${encodeURIComponent(subject)}` +
         `&body=${encodeURIComponent(
             `Name: ${name}\nEmail: ${email}\n\n${message}`
